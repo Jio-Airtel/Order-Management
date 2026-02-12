@@ -1,0 +1,7 @@
+Linux
+Github
+Teraform
+Ansabale
+Shell script
+Kubernetics
+Docker
